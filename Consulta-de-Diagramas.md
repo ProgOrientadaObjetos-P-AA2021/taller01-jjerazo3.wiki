@@ -69,3 +69,8 @@ UML usa elementos y los asocia de diferentes formas para formar diagramas que re
 **Diagrama de temporización** Al igual que en los diagramas de secuencia, se representa el comportamiento de los objetos en un período de tiempo dado. Si hay un solo objeto, el diagrama es simple. Si hay más de un objeto, las interacciones de los objetos se muestran durante ese período de tiempo particular.
 
 **Diagrama de caso de uso** Representa una funcionalidad particular de un sistema. Se crea para ilustrar cómo se relacionan las funcionalidades con sus controladores (actores) internos/externos.
+
+
+**Bibliografia:**
+https://www.lucidchart.com/pages/es/que-es-el-lenguaje-unificado-de-modelado-uml
+https://www.teatroabadia.com/es/uploads/documentos/iagramas_del_uml.pdf
