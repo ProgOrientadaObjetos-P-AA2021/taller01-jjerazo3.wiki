@@ -70,6 +70,7 @@ UML usa elementos y los asocia de diferentes formas para formar diagramas que re
 
 **Diagrama de caso de uso** Representa una funcionalidad particular de un sistema. Se crea para ilustrar cómo se relacionan las funcionalidades con sus controladores (actores) internos/externos.
 
+![](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-jjerazo3/main/Capture2.PNG)
 
 **Bibliografia:**
 https://www.lucidchart.com/pages/es/que-es-el-lenguaje-unificado-de-modelado-uml
